@@ -1,14 +1,17 @@
 {
   "channel": "stable",
-  "version": "1.0.18",
-  "cloudHomeImage": "ghcr.io/phannho1232/bigmanbot-cloud-home@sha256:eeccad7e573d8ddb3c5068c2ffc4c1079dd32ab8127c424148769aa92f6a9863",
+  "version": "1.0.19",
   "platforms": [
     "linux/amd64"
   ],
-  "releaseUrl": "https://github.com/ImTheOne-9/BigmanBot-Releases/releases/tag/v1.0.18",
-  "releasedAt": "2026-12-18T01:21:53Z",
-  "promotedAt": "2026-12-18T06:38:00Z",
+  "releaseUrl": "https://github.com/ImTheOne-9/BigmanBot-Releases/releases/tag/v1.0.19",
+  "releasedAt": "2026-12-25T02:15:41Z",
+  "promotedAt": "2026-12-25T02:15:41Z",
   "history": [
+    {
+      "version": "1.0.19",
+      "promotedAt": "2026-12-25T02:15:41Z"
+    },
     {
       "version": "1.0.18",
       "promotedAt": "2026-12-18T06:38:00Z"
