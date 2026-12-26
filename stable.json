@@ -1,13 +1,17 @@
 {
   "channel": "stable",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "platforms": [
     "linux/amd64"
   ],
-  "releaseUrl": "https://github.com/ImTheOne-9/BigmanBot-Releases/releases/tag/v1.0.19",
-  "releasedAt": "2026-12-25T02:15:41Z",
-  "promotedAt": "2026-12-25T02:15:41Z",
+  "releaseUrl": "https://github.com/ImTheOne-9/BigmanBot-Releases/releases/tag/v1.0.20",
+  "releasedAt": "2026-12-26T01:20:57Z",
+  "promotedAt": "2026-12-26T01:20:57Z",
   "history": [
+    {
+      "version": "1.0.20",
+      "promotedAt": "2026-12-26T01:20:57Z"
+    },
     {
       "version": "1.0.19",
       "promotedAt": "2026-12-25T02:15:41Z"
